@@ -1,0 +1,10 @@
+#!/bin/bash
+
+# jobname
+#SBATCH --job-name=fast-kpc2-wt
+
+# queue
+#SBATCH --partition=amdcpu
+#SBATCH --ntasks=1
+
+python run-fast-alt.py
